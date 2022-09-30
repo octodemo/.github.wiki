@@ -3,6 +3,7 @@
 
 Secrets shall not be introduced unless thoroughly evaluated for proper policies around generation, storage, least privilege,  protection, leak detection, rotation, and revocation.
 
+A [Secret Scanning Custom Pattern](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/defining-custom-patterns-for-secret-scanning) shall be established at the organization level for any newly introduced secret types.  See the "[Custom-Patterns](https://github.com/advanced-security/secret-scanning-custom-patterns)" repo for community patterns.  
 
 # Remediate a leaked secret
 
