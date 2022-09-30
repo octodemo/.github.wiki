@@ -1,0 +1,25 @@
+# Secret Policy
+
+Secrets shall not be introduced unless thoroughly evaluated for proper policies around generation, storage, least privilege,  protection, leak detection, rotation, and revocation.
+
+
+# Remediate a leaked secret
+
+## Assess impact to revoke
+
+Review "[Securing compromised secrets](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/managing-alerts-from-secret-scanning#securing-compromised-secrets)"
+
+## Rotate the secret
+
+This process will vary by secret type, review documentation for each.
+
+## Revoke the secret
+
+If you confirm a secret is real and that you intend to fix it later, you should aim to remediate the secret as soon as possible. For example, you might revoke the secret and remove the secret from the repository's commit history. Real secrets that have been exposed must be revoked to avoid unauthorized access. You might consider first rotating the secret before revoking it. 
+
+## Rewrite your git history
+For more information, see "[Removing sensitive data from a repository](https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)."
+
+You can purge a file from your repository's history using either the git filter-repo tool or the BFG Repo-Cleaner open source tool.  For more information see "[Purging a file from your repository's history](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#purging-a-file-from-your-repositorys-history)"
+
+You must take a few more steps to fully remove the data from GitHub. See "[Fully removing the data from GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository#fully-removing-the-data-from-github)".
