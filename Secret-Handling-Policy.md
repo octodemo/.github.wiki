@@ -13,6 +13,7 @@ The "[Securing Code](https://docs.github.com/en/code-security/supply-chain-secur
 ## Rotate the secret
 
 This process will vary by secret type, review documentation for each.
+- example: [Refreshing user-to-server GitHub App Access tokens](https://docs.github.com/en/developers/apps/building-github-apps/refreshing-user-to-server-access-tokens)
 
 ## Revoke the secret
 
