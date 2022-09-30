@@ -1,4 +1,5 @@
 # Secret Policy
+( a sample secret handling policy)
 
 Secrets shall not be introduced unless thoroughly evaluated for proper policies around generation, storage, least privilege,  protection, leak detection, rotation, and revocation.
 
