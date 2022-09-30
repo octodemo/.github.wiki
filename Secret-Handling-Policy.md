@@ -8,9 +8,7 @@ A [Secret Scanning Custom Pattern](https://docs.github.com/en/enterprise-cloud@l
 # Remediate a leaked secret
 
 ## Assess impact to revoke
-The "[Securing Code](https://docs.github.com/en/code-security/supply-chain-security/end-to-end-supply-chain/securing-code#whats-the-risk)" article will help to understand the supply chain risk. 
-
-Review "[Securing compromised secrets](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/managing-alerts-from-secret-scanning#securing-compromised-secrets)"
+The "[Securing Code](https://docs.github.com/en/code-security/supply-chain-security/end-to-end-supply-chain/securing-code#whats-the-risk)" article will help to understand the supply chain risk. Further, review the "[Securing compromised secrets](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/managing-alerts-from-secret-scanning#securing-compromised-secrets)" article.
 
 ## Rotate the secret
 
