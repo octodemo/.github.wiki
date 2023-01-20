@@ -5,7 +5,21 @@ Secrets shall not be introduced unless thoroughly evaluated for proper policies 
 
 A [Secret Scanning Custom Pattern](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/defining-custom-patterns-for-secret-scanning) shall be established at the organization level for any newly introduced secret types.  See the "[Custom-Patterns](https://github.com/advanced-security/secret-scanning-custom-patterns)" repo for community patterns.  
 
+# Push Protection
+
+Your git push has been blocked.  Review the following guidance
+
+## Remove the secret
+Review the guidance to [remove the secret from your local commit](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/pushing-a-branch-blocked-by-push-protection#resolving-a-blocked-push-on-the-command-line) and attempt your push again.
+
+## Bypass the alert
+Review the Secret Policy to ensure you are in compliance and follow the [bypass guidance](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/protecting-pushes-with-secret-scanning#allowing-a-blocked-secret-to-be-pushed)
+
+
+
 # Remediate a leaked secret
+
+Your secret has reached a git repository and is accompanied by a Secret Scanning alert.
 
 ## Assess impact to revoke
 The "[Securing Code](https://docs.github.com/en/code-security/supply-chain-security/end-to-end-supply-chain/securing-code#whats-the-risk)" article will help to understand the supply chain risk. Further, review the "[Securing compromised secrets](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/managing-alerts-from-secret-scanning#securing-compromised-secrets)" article.
