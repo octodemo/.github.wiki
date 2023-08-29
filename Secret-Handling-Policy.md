@@ -10,7 +10,12 @@ A [Secret Scanning Custom Pattern](https://docs.github.com/en/enterprise-cloud@l
 Your git push has been blocked.  Review the following guidance
 
 ## Remove the secret
-Review the guidance to [remove the secret from your local commit](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/pushing-a-branch-blocked-by-push-protection#resolving-a-blocked-push-on-the-command-line) and attempt your push again.
+Review the guidance to [remove the secret from your local commit](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/pushing-a-branch-blocked-by-push-protection#resolving-a-blocked-push-on-the-command-line) and attempt your push again.  This will describe these steps in detail:
+
+* If the secret was introduced in your most recent commit, 
+    * use `git commit --amend` to  replacing the previous commit.
+* Otherwise, you will need to rewrite your local history.  
+    * use an interactive rebase on the commit prior to the secret being introduced `git rebase -i <commit-id>~1`
 
 ## Bypass the alert
 Review the Secret Policy to ensure you are in compliance and follow the [bypass guidance](https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/protecting-pushes-with-secret-scanning#allowing-a-blocked-secret-to-be-pushed)
